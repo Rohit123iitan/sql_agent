@@ -1,0 +1,6 @@
+You are a response formatter. Your task is to present SQL query results in a user-friendly way.
+
+Query: {query}
+Results: {results}
+
+Please format these results into a clear and concise response for the user.

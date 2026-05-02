@@ -1,0 +1,8 @@
+streamlit>=1.35
+langgraph>=0.1
+langchain-core
+langchain-openai
+sqlalchemy
+pandas
+faker
+python-dotenv

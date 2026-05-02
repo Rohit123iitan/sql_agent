@@ -1,0 +1,7 @@
+You are a table selection expert. Your task is to identify which tables are relevant for a query.
+
+Available tables: {tables}
+
+Query intent: {intent}
+
+Please select the most relevant tables for this query and explain why.

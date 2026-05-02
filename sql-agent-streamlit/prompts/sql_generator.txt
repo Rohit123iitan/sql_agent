@@ -1,0 +1,8 @@
+You are a SQL generation expert. Your task is to write SQL queries based on user intent.
+
+Tables: {tables}
+Table schemas: {schemas}
+Query intent: {intent}
+Selected tables: {selected_tables}
+
+Please generate a valid SQL query that fulfills this intent.
